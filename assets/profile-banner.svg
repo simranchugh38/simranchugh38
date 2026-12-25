@@ -33,9 +33,7 @@
   <g text-anchor="middle" font-family="Arial, sans-serif">
     <text x="600" y="150" font-size="68" font-weight="700"
           fill="#ffffff">Simran Chugh</text>
-    <rect x="470" y="174" width="260" height="4" rx="2"
-          fill="url(#accent)"/>
-    <text x="600" y="270" font-size="19" fill="#a5f3fc">
+    <text x="600" y="270" font-size="22" fill="#a5f3fc">
       Building intelligent applications and scalable services
     </text>
   </g>
