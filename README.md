@@ -9,7 +9,7 @@
 <br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-simranchugh38-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/simranchugh38)
-[![Email](https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:simranchugh38@gmail.com)
+[![Email](https://img.shields.io/badge/Email-simranchugh38@gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:simranchugh38@gmail.com)
 
 </div>
 
