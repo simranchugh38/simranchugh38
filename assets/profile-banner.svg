@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1026"/>
+      <stop offset="50%" stop-color="#38205f"/>
+      <stop offset="100%" stop-color="#07566a"/>
+    </linearGradient>
+    <linearGradient id="accent">
+      <stop offset="0%" stop-color="#c084fc"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36"
+             patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none"
+            stroke="#ffffff" stroke-opacity=".07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke="#a78bfa" stroke-width="2" opacity=".5">
+    <path d="M0 240L80 160 150 200 220 110"/>
+    <circle cx="80" cy="160" r="6"/>
+    <circle cx="150" cy="200" r="6"/>
+    <circle cx="220" cy="110" r="6"/>
+  </g>
+  <g fill="none" stroke="#67e8f9" stroke-width="2" opacity=".5">
+    <path d="M1200 80L1120 150 1050 100 980 190"/>
+    <circle cx="1120" cy="150" r="6"/>
+    <circle cx="1050" cy="100" r="6"/>
+    <circle cx="980" cy="190" r="6"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, sans-serif">
+    <text x="600" y="150" font-size="68" font-weight="700"
+          fill="#ffffff">Simran Chugh</text>
+    <rect x="470" y="174" width="260" height="4" rx="2"
+          fill="url(#accent)"/>
+    <text x="600" y="270" font-size="19" fill="#a5f3fc">
+      Building intelligent applications and scalable services
+    </text>
+  </g>
+</svg>
