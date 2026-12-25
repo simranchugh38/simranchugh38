@@ -1,40 +1,62 @@
 <svg xmlns="http://www.w3.org/2000/svg"
      width="1200" height="320" viewBox="0 0 1200 320">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1026"/>
-      <stop offset="50%" stop-color="#38205f"/>
-      <stop offset="100%" stop-color="#07566a"/>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#080d1d"/>
+      <stop offset=".5" stop-color="#211437"/>
+      <stop offset="1" stop-color="#062b38"/>
     </linearGradient>
     <linearGradient id="accent">
-      <stop offset="0%" stop-color="#c084fc"/>
-      <stop offset="100%" stop-color="#22d3ee"/>
+      <stop stop-color="#c084fc"/>
+      <stop offset=".5" stop-color="#f5d0fe"/>
+      <stop offset="1" stop-color="#22d3ee"/>
     </linearGradient>
-    <pattern id="grid" width="36" height="36"
-             patternUnits="userSpaceOnUse">
-      <path d="M36 0H0V36" fill="none"
-            stroke="#ffffff" stroke-opacity=".07"/>
-    </pattern>
+    <radialGradient id="halo">
+      <stop stop-color="#a855f7" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
   </defs>
+
   <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
-  <g fill="none" stroke="#a78bfa" stroke-width="2" opacity=".5">
-    <path d="M0 240L80 160 150 200 220 110"/>
-    <circle cx="80" cy="160" r="6"/>
-    <circle cx="150" cy="200" r="6"/>
-    <circle cx="220" cy="110" r="6"/>
+  <ellipse cx="600" cy="160" rx="470" ry="190"
+           fill="url(#halo)"/>
+
+  <g fill="none" stroke="url(#accent)" stroke-width="1.4">
+    <g opacity=".45">
+      <path d="M0 245 C100 245 140 85 285 110"/>
+      <path d="M0 260 C100 260 145 100 285 125"/>
+      <path d="M0 275 C100 275 150 115 285 140"/>
+      <path d="M1200 75 C1100 75 1060 235 915 210"/>
+      <path d="M1200 60 C1100 60 1055 220 915 195"/>
+      <path d="M1200 45 C1100 45 1050 205 915 180"/>
+    </g>
+    <g opacity=".2">
+      <ellipse cx="600" cy="145" rx="360" ry="115"
+               transform="rotate(-9 600 145)"/>
+      <ellipse cx="600" cy="145" rx="375" ry="120"
+               transform="rotate(9 600 145)"/>
+    </g>
   </g>
-  <g fill="none" stroke="#67e8f9" stroke-width="2" opacity=".5">
-    <path d="M1200 80L1120 150 1050 100 980 190"/>
-    <circle cx="1120" cy="150" r="6"/>
-    <circle cx="1050" cy="100" r="6"/>
-    <circle cx="980" cy="190" r="6"/>
+
+  <g fill="#c4b5fd">
+    <circle cx="180" cy="113" r="3"/>
+    <circle cx="285" cy="110" r="4"/>
+    <circle cx="335" cy="58" r="2"/>
   </g>
-  <g text-anchor="middle" font-family="Arial, sans-serif">
-    <text x="600" y="150" font-size="68" font-weight="700"
-          fill="#ffffff">Simran Chugh</text>
-    <text x="600" y="270" font-size="22" fill="#a5f3fc">
-      Building intelligent applications and scalable services
-    </text>
+  <g fill="#67e8f9">
+    <circle cx="1020" cy="207" r="3"/>
+    <circle cx="915" cy="210" r="4"/>
+    <circle cx="870" cy="264" r="2"/>
   </g>
+
+  <text x="600" y="177" text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="86" font-weight="bold" fill="#faf5ff"
+        textLength="560" lengthAdjust="spacingAndGlyphs">
+    Simran Chugh
+  </text>
+
+  <path d="M320 198 Q600 216 880 198"
+        fill="none" stroke="url(#accent)" stroke-width="3"
+        stroke-linecap="round"/>
 </svg>
